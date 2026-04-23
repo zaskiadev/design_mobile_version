@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #dc2626;
+  --color-primary-container: #121212;
+  --color-background: #EBE9E4;
+  --color-surface: #EBE9E4;
+  --color-on-surface: #121212;
+  --color-on-surface-variant: #121212;
+  --color-surface-container: #EBE9E4;
+  --color-surface-container-highest: #EBE9E4;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-[#121212] font-sans antialiased min-h-screen relative;
+  }
+}
+
+@layer utilities {
+  .text-stroke-black {
+    -webkit-text-stroke: 2px #121212;
+    color: transparent;
+  }
+  
+  .bold-border {
+    @apply border-[3px] border-black;
+  }
+  
+  .label-text {
+    @apply text-[11px] font-black tracking-[0.2em] uppercase;
+  }
+  
+  .hero-text {
+    @apply text-5xl md:text-[80px] font-black tracking-tighter leading-none uppercase;
+  }
+}
+

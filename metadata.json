@@ -1,0 +1,12 @@
+{
+  "name": "WorkSync HR",
+  "description": "A professional employee attendance and HR management portal with neomorphic design.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Attendance Tracking",
+    "Geofencing",
+    "Employee Self-Service"
+  ]
+}
